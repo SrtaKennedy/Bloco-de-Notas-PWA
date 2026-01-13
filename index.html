@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Notepad</title>
+
+    <link rel="manifest" href="/manifest.json" />
+  </head>
+  <body>
+    <div class="window">
+      <header class="title-bar">
+        <span class="title">Bloco de Notas</span>
+
+        <div class="window-controls">
+          <button id="toggle-theme">🌙</button>
+          <button id="minimize">-</button>
+          <button id="close">X</button>
+        </div>
+      </header>
+
+      <nav class="menu-bar">
+        <div class="menu">
+          <button class="menu-title">Arquivo</button>
+          <div class="menu-dropdown">
+            <button id="menu-abrir" class="text-color">Abrir...</button>
+            <button id="menu-novo" class="text-color">Novo</button>
+            <button id="menu-salvar" class="text-color">Salvar</button>
+            <button id="menu-sair" class="text-color">Sair</button>
+          </div>
+        </div>
+
+        <div class="menu">
+          <button class="menu-title">Ajuda</button>
+          <div class="menu-dropdown">
+            <button id="menu-sobre">Sobre</button>
+          </div>
+        </div>
+      </nav>
+
+      <main class="editor">
+        <textarea id="note" placeholder="Digite sua nota aqui..."></textarea>
+      </main>
+    </div>
+
+    <div id="open-modal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Abrir nota</h2>
+
+        <ul id="notes-list"></ul>
+
+        <button id="close-open-modal">Fechar</button>
+      </div>
+    </div>
+
+    <div id="about-modal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Sobre o Bloco de Notas</h2>
+        <p>Aplicativo de notas pessoal.</p>
+        <p>Autora: Ruth</p>
+        <p>Licença: Livre</p>
+        <p>Código aberto.</p>
+
+        <button id="close-about">Fechar</button>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

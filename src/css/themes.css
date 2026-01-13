@@ -1,0 +1,15 @@
+:root {
+    --bg: #f3e9df;
+    --surface: #fffaf5;
+    --primary: #f2b5ce;
+    --menu: #f7d6e5;
+    --text: #2b2b2b;
+}
+
+.dark {
+    --bg: #1e1e1e;
+    --surface: #2a2a2a;
+    --primary: #ff7da8;
+    --menu: #333;
+    --text: #f1f1f1;
+}
