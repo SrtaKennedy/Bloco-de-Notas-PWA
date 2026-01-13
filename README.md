@@ -18,7 +18,11 @@ Este projeto **não tem objetivo comercial**. Ele foi criado como estudo, experi
 
 ## Preview
 
-
+<div align="center" width="150" height="150">
+    
+  https://github.com/user-attachments/assets/3c416fb3-3a29-4a09-9cfa-828957eabad8
+  
+</div>
 
 
 ## 🧱 Tecnologias Utilizadas
