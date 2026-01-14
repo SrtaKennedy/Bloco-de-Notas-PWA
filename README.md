@@ -191,18 +191,6 @@ Você pode estudar, modificar e reutilizar.
 
 ---
 
-## 👩‍💻 Autora
-
-<div align="center">
-
-  **RuthellenPJ**
-
-</div>
-
-Projeto desenvolvido para aprendizado, portfólio e evolução técnica.
-
----
-
 ## 💬 Observação Final
 
 Este PWA cumpriu exatamente seu papel:
@@ -214,4 +202,21 @@ O próximo passo é natural:
 🚀 **Electron.**
 
 Sem desperdício, sem retrabalho, sem arrependimento.
+
+---
+
+## 👩‍💻 Autora
+
+<div align="center">
+
+  **RuthellenPJ**
+
+<p>
+
+<i>Projeto desenvolvido para aprendizado, portfólio e evolução técnica.</i>
+
+</p>
+
+</div>
+
 
