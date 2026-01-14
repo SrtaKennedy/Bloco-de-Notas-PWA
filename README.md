@@ -193,7 +193,10 @@ Você pode estudar, modificar e reutilizar.
 
 ## 👩‍💻 Autora
 
-**Ruth**  
+<div align="center">
+  **Ruth**
+<\div>
+
 Projeto desenvolvido para aprendizado, portfólio e evolução técnica.
 
 ---
